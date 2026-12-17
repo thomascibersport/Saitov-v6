@@ -1,0 +1,22 @@
+{
+    "subscriptions_by_status": {
+        "Canceled": 11,
+        "Active": 12,
+        "Expired": 12
+    },
+    "top_plan_by_active_mrr": {
+        "plan_name": "Family Plan",
+        "mrr": 239.94
+    },
+    "user_with_most_canceled": {
+        "user_name": "Jonah",
+        "canceled_count": 4
+    },
+    "average_cost_by_plan": {
+        "Student Plan": 4.99,
+        "Family Plan": 39.99,
+        "Premium Plan": 29.99,
+        "Pro Plan": 19.99,
+        "Basic Plan": 9.99
+    }
+}

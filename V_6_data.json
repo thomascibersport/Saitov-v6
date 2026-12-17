@@ -1,0 +1,317 @@
+[
+    {
+        "subscription_id": "SUB-1000",
+        "user_name": "Elisha",
+        "plan_name": "Student Plan",
+        "status": "Canceled",
+        "start_date": "04.09.2026",
+        "end_date": "03.11.2026",
+        "monthly_cost": 4.99
+    },
+    {
+        "subscription_id": "SUB-1001",
+        "user_name": "Desmond",
+        "plan_name": "Family Plan",
+        "status": "Active",
+        "start_date": "10.08.2026",
+        "end_date": "22.12.2026",
+        "monthly_cost": 39.99
+    },
+    {
+        "subscription_id": "SUB-1002",
+        "user_name": "Jonah",
+        "plan_name": "Premium Plan",
+        "status": "Canceled",
+        "start_date": "03.09.2026",
+        "end_date": "29.08.2027",
+        "monthly_cost": 29.99
+    },
+    {
+        "subscription_id": "SUB-1003",
+        "user_name": "Donn",
+        "plan_name": "Pro Plan",
+        "status": "Expired",
+        "start_date": "08.07.2026",
+        "end_date": "18.10.2026",
+        "monthly_cost": 19.99
+    },
+    {
+        "subscription_id": "SUB-1004",
+        "user_name": "Nestor",
+        "plan_name": "Family Plan",
+        "status": "Expired",
+        "start_date": "12.07.2026",
+        "end_date": "11.08.2026",
+        "monthly_cost": 39.99
+    },
+    {
+        "subscription_id": "SUB-1005",
+        "user_name": "Kasandra",
+        "plan_name": "Premium Plan",
+        "status": "Active",
+        "start_date": "26.09.2026",
+        "end_date": "20.11.2026",
+        "monthly_cost": 29.99
+    },
+    {
+        "subscription_id": "SUB-1006",
+        "user_name": "Desmond",
+        "plan_name": "Family Plan",
+        "status": "Active",
+        "start_date": "21.04.2027",
+        "end_date": "05.06.2027",
+        "monthly_cost": 39.99
+    },
+    {
+        "subscription_id": "SUB-1007",
+        "user_name": "Keneth",
+        "plan_name": "Pro Plan",
+        "status": "Active",
+        "start_date": "05.12.2026",
+        "end_date": "21.03.2027",
+        "monthly_cost": 19.99
+    },
+    {
+        "subscription_id": "SUB-1008",
+        "user_name": "Nestor",
+        "plan_name": "Basic Plan",
+        "status": "Expired",
+        "start_date": "21.04.2026",
+        "end_date": "02.10.2026",
+        "monthly_cost": 9.99
+    },
+    {
+        "subscription_id": "SUB-1009",
+        "user_name": "Vince",
+        "plan_name": "Student Plan",
+        "status": "Expired",
+        "start_date": "11.05.2026",
+        "end_date": "09.08.2026",
+        "monthly_cost": 4.99
+    },
+    {
+        "subscription_id": "SUB-1010",
+        "user_name": "Reuben",
+        "plan_name": "Family Plan",
+        "status": "Canceled",
+        "start_date": "20.06.2026",
+        "end_date": "17.11.2026",
+        "monthly_cost": 39.99
+    },
+    {
+        "subscription_id": "SUB-1011",
+        "user_name": "Desmond",
+        "plan_name": "Basic Plan",
+        "status": "Expired",
+        "start_date": "20.05.2026",
+        "end_date": "02.11.2026",
+        "monthly_cost": 9.99
+    },
+    {
+        "subscription_id": "SUB-1012",
+        "user_name": "Desmond",
+        "plan_name": "Premium Plan",
+        "status": "Expired",
+        "start_date": "17.04.2026",
+        "end_date": "10.08.2026",
+        "monthly_cost": 29.99
+    },
+    {
+        "subscription_id": "SUB-1013",
+        "user_name": "Jonah",
+        "plan_name": "Student Plan",
+        "status": "Canceled",
+        "start_date": "20.02.2026",
+        "end_date": "19.08.2026",
+        "monthly_cost": 4.99
+    },
+    {
+        "subscription_id": "SUB-1014",
+        "user_name": "Yanira",
+        "plan_name": "Pro Plan",
+        "status": "Active",
+        "start_date": "13.02.2027",
+        "end_date": "11.06.2027",
+        "monthly_cost": 19.99
+    },
+    {
+        "subscription_id": "SUB-1015",
+        "user_name": "Gordon",
+        "plan_name": "Family Plan",
+        "status": "Active",
+        "start_date": "22.10.2026",
+        "end_date": "22.12.2026",
+        "monthly_cost": 39.99
+    },
+    {
+        "subscription_id": "SUB-1016",
+        "user_name": "Shelby",
+        "plan_name": "Student Plan",
+        "status": "Expired",
+        "start_date": "15.05.2026",
+        "end_date": "20.10.2026",
+        "monthly_cost": 4.99
+    },
+    {
+        "subscription_id": "SUB-1017",
+        "user_name": "Jonah",
+        "plan_name": "Basic Plan",
+        "status": "Canceled",
+        "start_date": "02.05.2026",
+        "end_date": "31.07.2026",
+        "monthly_cost": 9.99
+    },
+    {
+        "subscription_id": "SUB-1018",
+        "user_name": "Dollie",
+        "plan_name": "Student Plan",
+        "status": "Active",
+        "start_date": "02.11.2026",
+        "end_date": "24.02.2027",
+        "monthly_cost": 4.99
+    },
+    {
+        "subscription_id": "SUB-1019",
+        "user_name": "Tarsha",
+        "plan_name": "Student Plan",
+        "status": "Canceled",
+        "start_date": "08.01.2026",
+        "end_date": "03.01.2027",
+        "monthly_cost": 4.99
+    },
+    {
+        "subscription_id": "SUB-1020",
+        "user_name": "Lizette",
+        "plan_name": "Student Plan",
+        "status": "Canceled",
+        "start_date": "13.01.2026",
+        "end_date": "12.06.2026",
+        "monthly_cost": 4.99
+    },
+    {
+        "subscription_id": "SUB-1021",
+        "user_name": "Marta",
+        "plan_name": "Basic Plan",
+        "status": "Expired",
+        "start_date": "29.04.2026",
+        "end_date": "21.09.2026",
+        "monthly_cost": 9.99
+    },
+    {
+        "subscription_id": "SUB-1022",
+        "user_name": "Yanira",
+        "plan_name": "Premium Plan",
+        "status": "Active",
+        "start_date": "23.06.2026",
+        "end_date": "17.12.2026",
+        "monthly_cost": 29.99
+    },
+    {
+        "subscription_id": "SUB-1023",
+        "user_name": "Jonah",
+        "plan_name": "Pro Plan",
+        "status": "Canceled",
+        "start_date": "16.01.2026",
+        "end_date": "17.03.2026",
+        "monthly_cost": 19.99
+    },
+    {
+        "subscription_id": "SUB-1024",
+        "user_name": "Dania",
+        "plan_name": "Pro Plan",
+        "status": "Expired",
+        "start_date": "19.06.2026",
+        "end_date": "21.10.2026",
+        "monthly_cost": 19.99
+    },
+    {
+        "subscription_id": "SUB-1025",
+        "user_name": "Lincoln",
+        "plan_name": "Family Plan",
+        "status": "Expired",
+        "start_date": "29.04.2026",
+        "end_date": "24.09.2026",
+        "monthly_cost": 39.99
+    },
+    {
+        "subscription_id": "SUB-1026",
+        "user_name": "Nestor",
+        "plan_name": "Family Plan",
+        "status": "Active",
+        "start_date": "25.08.2026",
+        "end_date": "02.02.2027",
+        "monthly_cost": 39.99
+    },
+    {
+        "subscription_id": "SUB-1027",
+        "user_name": "Gordon",
+        "plan_name": "Pro Plan",
+        "status": "Canceled",
+        "start_date": "23.08.2026",
+        "end_date": "20.01.2027",
+        "monthly_cost": 19.99
+    },
+    {
+        "subscription_id": "SUB-1028",
+        "user_name": "Kasandra",
+        "plan_name": "Family Plan",
+        "status": "Canceled",
+        "start_date": "08.06.2026",
+        "end_date": "08.07.2026",
+        "monthly_cost": 39.99
+    },
+    {
+        "subscription_id": "SUB-1029",
+        "user_name": "Hermine",
+        "plan_name": "Pro Plan",
+        "status": "Canceled",
+        "start_date": "15.10.2026",
+        "end_date": "12.07.2027",
+        "monthly_cost": 19.99
+    },
+    {
+        "subscription_id": "SUB-1030",
+        "user_name": "Nestor",
+        "plan_name": "Pro Plan",
+        "status": "Expired",
+        "start_date": "23.05.2026",
+        "end_date": "09.10.2026",
+        "monthly_cost": 19.99
+    },
+    {
+        "subscription_id": "SUB-1031",
+        "user_name": "Bernie",
+        "plan_name": "Family Plan",
+        "status": "Active",
+        "start_date": "12.11.2026",
+        "end_date": "13.01.2027",
+        "monthly_cost": 39.99
+    },
+    {
+        "subscription_id": "SUB-1032",
+        "user_name": "Dania",
+        "plan_name": "Family Plan",
+        "status": "Active",
+        "start_date": "16.12.2026",
+        "end_date": "09.06.2027",
+        "monthly_cost": 39.99
+    },
+    {
+        "subscription_id": "SUB-1033",
+        "user_name": "Emile",
+        "plan_name": "Premium Plan",
+        "status": "Expired",
+        "start_date": "11.06.2026",
+        "end_date": "04.10.2026",
+        "monthly_cost": 29.99
+    },
+    {
+        "subscription_id": "SUB-1034",
+        "user_name": "Gordon",
+        "plan_name": "Student Plan",
+        "status": "Active",
+        "start_date": "08.04.2027",
+        "end_date": "08.08.2027",
+        "monthly_cost": 4.99
+    }
+]
